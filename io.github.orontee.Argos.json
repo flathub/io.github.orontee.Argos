@@ -21,8 +21,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/orontee/argos.git",
-                    "tag": "v1.19.6",
-                    "commit": "fe41125363edbc657d0733fb4012b57b709084b5"
+                    "tag": "v1.19.7",
+                    "commit": "d1630e9a62471667943d3d1bc4e693062a08e3c2"
                 }
             ]
         }
